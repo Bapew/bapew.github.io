@@ -547,33 +547,7 @@
         .menu-toggle.active span:nth-child(3) {
             transform: rotate(-45deg) translate(7px, -6px);
         }
-
-        /* Новогодняя ёлка на фоне */
-        .bg-tree {
-            position: fixed;
-            bottom: -30px;
-            left: -30px;
-            width: 300px;
-            height: 450px;
-            pointer-events: none;
-            z-index: 0;
-            opacity: 0.5;
-            animation: treeGlow 4s ease-in-out infinite;
-        }
         
-        .bg-tree svg {
-            width: 100%;
-            height: 100%;
-            filter: drop-shadow(0 0 20px rgba(251, 191, 36, 0.3));
-        }
-        
-        @keyframes treeGlow {
-            0%, 100% { opacity: 0.4; }
-            50% { opacity: 0.6; }
-        }
-        
-        body.light-theme .bg-tree { opacity: 0.3; }
-
         @media (max-width: 768px) {
             .menu-toggle { display: flex; }
             
@@ -660,22 +634,6 @@
         }
     </style>
 </head>
-        <div class="bg-tree" aria-hidden="true">
-        <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
-            <!-- Ёлка -->
-            <path d="M100 20 L60 100 L80 100 L50 160 L75 160 L40 230 L160 230 L125 160 L150 160 L120 100 L140 100 Z" fill="#166534" opacity="0.15"/>
-            <!-- Ствол -->
-            <rect x="90" y="230" width="20" height="30" fill="#78350f" opacity="0.2"/>
-            <!-- Шарики -->
-            <circle cx="80" cy="120" r="5" fill="#dc2626" opacity="0.3"/>
-            <circle cx="120" cy="140" r="5" fill="#fbbf24" opacity="0.3"/>
-            <circle cx="90" cy="180" r="5" fill="#dc2626" opacity="0.3"/>
-            <circle cx="130" cy="200" r="5" fill="#fbbf24" opacity="0.3"/>
-            <circle cx="100" cy="220" r="5" fill="#dc2626" opacity="0.3"/>
-            <!-- Звезда -->
-            <path d="M100 10 L103 18 L111 18 L105 23 L107 31 L100 26 L93 31 L95 23 L89 18 L97 18 Z" fill="#fbbf24" opacity="0.4"/>
-        </svg>
-    </div>
 <body>
     <div id="snow" aria-hidden="true"></div>
 
