@@ -10,7 +10,7 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FlashStudio | Новый год скоро❄️</title>
+    <title>FlashStudio❄️</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -345,7 +345,12 @@
             backdrop-filter: blur(8px);
             font-size: 12px; font-weight: 600;
         }
-        .platform-chip i { color: var(--newyear-gold); }
+        .platform-icon {
+            width: 18px;
+            height: 18px;
+            object-fit: contain;
+            vertical-align: middle;
+        }
         .price-line { font-size: 14px; color: var(--text-secondary); }
         .price-free { color: #10b981; font-weight: 800; font-size: 16px; }
         .download-buttons {
@@ -399,8 +404,15 @@
             font-size: 16px;
             transition: transform 0.2s ease, border-color 0.3s, background 0.3s;
         }
-        .store-icons svg { width: 20px; height: 20px; cursor: pointer; }
-        .store-icons i { cursor: pointer; }
+        .store-icon-img {
+            width: 22px;
+            height: 22px;
+            object-fit: contain;
+            transition: transform 0.2s ease;
+        }
+        .store-icons a:hover .store-icon-img {
+            transform: scale(1.15);
+        }
         .store-icons > *:hover {
             transform: translateY(-2px) scale(1.06);
             border-color: var(--newyear-gold);
@@ -706,8 +718,14 @@
                             </p>
 
                             <div class="platforms">
-                                <span class="platform-chip"><i class="fas fa-download"></i> Скачать с сайта</span>
-                                <span class="platform-chip"><i class="fas fa-store"></i> RuStore</span>
+                                <span class="platform-chip">
+                                    <img src="images/site.png" alt="Сайт" class="platform-icon">
+                                    Скачать с сайта
+                                </span>
+                                <span class="platform-chip">
+                                    <img src="images/rustore.png" alt="RuStore" class="platform-icon">
+                                    RuStore
+                                </span>
                             </div>
 
                             <div class="price-line">Цена: <span class="price-free">Бесплатно</span></div>
@@ -725,14 +743,14 @@
 
                     <button class="price-btn" id="toggleCard" aria-expanded="false">Подробнее</button>
 
-                    <div class="store-icons">
-                        <a href="#" title="Скачать с сайта" aria-label="Скачать с сайта">
-                            <i class="fas fa-download"></i>
-                        </a>
-                        <a href="#" title="RuStore" aria-label="RuStore">
-                            <i class="fas fa-store"></i>
-                        </a>
-                    </div>
+                <div class="store-icons">
+                    <a href="#" title="Скачать с сайта" aria-label="Скачать с сайта">
+                        <img src="images/site.png" alt="Скачать с сайта" class="store-icon-img">
+                    </a>
+                    <a href="#" title="RuStore" aria-label="RuStore">
+                        <img src="images/rustore.png" alt="RuStore" class="store-icon-img">
+                    </a>
+                </div>
                 </div>
             </div>
         </div>
@@ -798,7 +816,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
-                        <p>Все анонсы тестирований мы публикуем в нашем Telegram-канале и Discord-сервере. Присоединяйтесь и следите за обновлениями!</p>
+                        <p>Все анонсы тестирований мы публикуем в нашем Telegram-канале, Discord-сервере и сообществе ВК. Присоединяйтесь и следите за обновлениями!</p>
                     </div>
                 </div>
                 <div class="faq-item">
